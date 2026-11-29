@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" role="img" aria-label="Phu thuy maua nen vong tron ma thuat tim">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#160a2b"/>
+      <stop offset="100%" stop-color="#3b1751"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0%" stop-color="#c27cf5" stop-opacity="0.65"/><stop offset="100%" stop-color="#7b34b5" stop-opacity="0"/></radialGradient>
+    <linearGradient id="robe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5d2a86"/>
+      <stop offset="100%" stop-color="#1d0d33"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="700" fill="url(#bg)"/>
+  <circle cx="300" cy="340" r="260" fill="url(#glow)"/>
+  <g stroke="#f0c46a" stroke-width="2" fill="none" opacity="0.5">
+    <circle cx="300" cy="340" r="180"/><circle cx="300" cy="340" r="140"/>
+    <path d="M300 160 L300 520 M120 340 L480 340 M174 214 L426 466 M426 214 L174 466"/>
+  </g>
+  <g transform="translate(300 0)">
+    <path d="M-100 620 L-70 340 L-30 300 L30 300 L70 340 L100 620 Z" fill="url(#robe)" stroke="#f0c46a" stroke-width="2"/>
+    <path d="M-30 300 L0 340 L30 300 L20 620 L-20 620 Z" fill="#2d1450"/>
+    <path d="M-70 340 L-120 430 L-90 470 L-60 420 Z" fill="url(#robe)" stroke="#f0c46a" stroke-width="2"/>
+    <path d="M70 340 L120 430 L90 470 L60 420 Z" fill="url(#robe)" stroke="#f0c46a" stroke-width="2"/>
+    <path d="M-72 170 Q0 90 72 170 L60 280 Q0 310 -60 280 Z" fill="#150a26"/>
+    <path d="M-50 180 Q0 130 50 180 L42 250 Q0 275 -42 250 Z" fill="#0a0512"/>
+    <circle cx="-16" cy="208" r="5" fill="#c27cf5"/><circle cx="16" cy="208" r="5" fill="#c27cf5"/>
+    <path d="M0 260 L0 300" stroke="#f0c46a" stroke-width="3"/>
+    <circle cx="-120" cy="430" r="26" fill="#c27cf5" opacity="0.85"/>
+    <circle cx="120" cy="430" r="26" fill="#c27cf5" opacity="0.85"/>
+  </g>
+  <g fill="#f0c46a" opacity="0.8">
+    <circle cx="180" cy="220" r="3"/><circle cx="420" cy="260" r="4"/><circle cx="150" cy="480" r="3"/>
+    <circle cx="460" cy="500" r="3"/><circle cx="300" cy="120" r="3"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" role="img" aria-label="Cung thu mieng rung voi cung vang phat sang">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101426"/>
+      <stop offset="100%" stop-color="#2c1b48"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0%" stop-color="#f0c46a" stop-opacity="0.45"/><stop offset="100%" stop-color="#f0c46a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7b5230"/>
+      <stop offset="100%" stop-color="#2b1a12"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="700" fill="url(#bg)"/>
+  <circle cx="380" cy="320" r="250" fill="url(#glow)"/>
+  <g fill="#0a0d1a" opacity="0.7">
+    <path d="M0 560 L60 420 L120 560 Z"/><path d="M80 580 L150 400 L220 580 Z"/>
+    <path d="M400 580 L470 410 L540 580 Z"/><path d="M480 600 L550 440 L600 600 Z"/>
+  </g>
+  <g stroke="#6d5a9a" stroke-width="4" opacity="0.5" fill="none">
+    <path d="M60 700 L60 260 M60 360 L30 320 M60 460 L90 420"/>
+    <path d="M540 700 L540 240 M540 340 L510 300 M540 440 L570 400"/>
+  </g>
+  <g transform="translate(280 0)">
+    <path d="M-90 620 L-60 340 L-30 300 L30 300 L60 340 L90 620 Z" fill="url(#leather)" stroke="#f0c46a" stroke-width="2"/>
+    <path d="M-30 300 L0 350 L30 300 L20 620 L-20 620 Z" fill="#3a2438"/>
+    <path d="M-60 340 L-110 410 L-80 460 L-50 410 Z" fill="url(#leather)" stroke="#f0c46a" stroke-width="2"/>
+    <path d="M60 340 L110 410 L80 460 L50 410 Z" fill="url(#leather)" stroke="#f0c46a" stroke-width="2"/>
+    <path d="M-66 160 Q0 90 66 160 L56 270 Q0 300 -56 270 Z" fill="#1b1029"/>
+    <path d="M-44 175 Q0 130 44 175 L38 240 Q0 265 -38 240 Z" fill="#0a0512"/>
+    <circle cx="-14" cy="200" r="5" fill="#f0c46a"/><circle cx="14" cy="200" r="5" fill="#f0c46a"/>
+    <path d="M-70 150 Q0 100 70 150" stroke="#6d4a2a" stroke-width="10" fill="none"/>
+  </g>
+  <g transform="translate(430 360)">
+    <path d="M-80 -180 Q60 0 -80 180" stroke="#f0c46a" stroke-width="8" fill="none"/>
+    <path d="M-80 -180 L-80 180" stroke="#f6e3b0" stroke-width="2"/>
+    <path d="M-80 0 L40 0" stroke="#f6e3b0" stroke-width="3"/>
+    <path d="M40 0 L20 -8 L20 8 Z" fill="#f0c46a"/>
+  </g>
+  <g fill="#f0c46a" opacity="0.8">
+    <circle cx="120" cy="200" r="3"/><circle cx="200" cy="280" r="2"/><circle cx="500" cy="160" r="3"/>
+    <circle cx="560" cy="260" r="2"/>
+  </g>
+</svg>

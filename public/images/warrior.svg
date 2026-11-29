@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" role="img" aria-label="Chien binh mac ao giap sat co vang">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0c2e"/>
+      <stop offset="100%" stop-color="#3d1a52"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9aa6bd"/>
+      <stop offset="50%" stop-color="#4d5870"/>
+      <stop offset="100%" stop-color="#222a3b"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0%" stop-color="#ffcf6b" stop-opacity="0.5"/><stop offset="100%" stop-color="#ffcf6b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="700" fill="url(#bg)"/>
+  <circle cx="300" cy="330" r="260" fill="url(#glow)"/>
+  <g stroke="#f0c46a" stroke-width="2" opacity="0.25" fill="none">
+    <circle cx="300" cy="330" r="200"/><circle cx="300" cy="330" r="240"/>
+  </g>
+  <path d="M440 600 L470 180 L482 180 L452 600 Z" fill="#c9d3e6"/>
+  <path d="M455 200 L470 150 L485 200 L470 220 Z" fill="#f0c46a"/>
+  <path d="M430 590 L490 590 L480 610 L440 610 Z" fill="#6b4a24"/>
+  <g transform="translate(300 0)">
+    <path d="M-90 560 L-70 330 L-40 300 L40 300 L70 330 L90 560 Z" fill="url(#steel)" stroke="#f0c46a" stroke-width="3"/>
+    <path d="M-40 300 L-30 220 L30 220 L40 300 Z" fill="#6b4a24"/>
+    <path d="M-70 330 L-110 400 L-90 470 L-70 440 Z" fill="url(#steel)" stroke="#f0c46a" stroke-width="2"/>
+    <path d="M70 330 L110 400 L90 470 L70 440 Z" fill="url(#steel)" stroke="#f0c46a" stroke-width="2"/>
+    <path d="M-56 120 Q0 70 56 120 L48 210 Q0 240 -48 210 Z" fill="url(#steel)" stroke="#f0c46a" stroke-width="3"/>
+    <path d="M-56 120 L-70 150 L-40 150 Z M56 120 L70 150 L40 150 Z" fill="#f0c46a"/>
+    <rect x="-34" y="150" width="68" height="12" fill="#0b0618"/>
+    <circle cx="-16" cy="156" r="4" fill="#ffcf6b"/><circle cx="16" cy="156" r="4" fill="#ffcf6b"/>
+    <path d="M-20 190 L20 190 L14 204 L-14 204 Z" fill="#2a1745"/>
+    <path d="M-90 560 L-100 640 L-40 640 L-30 560 Z M90 560 L100 640 L40 640 L30 560 Z" fill="url(#steel)" stroke="#f0c46a" stroke-width="2"/>
+  </g>
+</svg>
